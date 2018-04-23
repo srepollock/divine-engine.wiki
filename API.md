@@ -1,0 +1,1 @@
+The API documentation for this project can be found and displayed under: http://spollock.ca/daemon-engine/docs
