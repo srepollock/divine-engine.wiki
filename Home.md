@@ -1,4 +1,4 @@
-# Welcome to the Daemon Engine wiki!
+# Welcome to the Divine Engine wiki!
 
 The Wiki, API and Documentation are all great resources into how this project works and I plan to keep adding to the documents, as this project progresses, significantly.
 
