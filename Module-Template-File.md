@@ -15,8 +15,8 @@ export class BaseClass {
     private privateVariable: string;
     ...
     // Getters/Setters
-    public set variable(s: string) { this.privateVariable = s; }
     public get variable(): string { return this.privateVariable; }
+    public set variable(s: string) { this.privateVariable = s; }
     ...
     // Methods
     constructor() {}
