@@ -6,9 +6,9 @@ An example for class modules
 /// Imports
 export class BaseClass {
     // Variables
-    public static s_publicStatic: string;
+    public static _publicStatic: string;
     ...
-    private static s_privateStatic: string;
+    private static _privateStatic: string;
     ...
     public publicVariable: string;
     ...
