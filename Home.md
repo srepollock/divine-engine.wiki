@@ -13,5 +13,3 @@ My name is Spencer Pollock (@srepollock) and this project is for my final projec
 ## Contributors
 
 > To contribute, please see the [CONTRIBUTING](https://github.com/srepollock/divine-engine/CONTRIBUTING.md) file.
-
-Spencer Pollock - @srepollock
