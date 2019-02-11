@@ -1,7 +1,7 @@
 🚨🚧🏗**under construction**🏗🚧🚨
 ## Requirements
 
-Unit tests are required to have 70%> pass rate before being accepted to a branch. If any tests are not passing, only the owner or an administrator may merge, and they must have a valid reason noted in the code review.
+Unit tests are required to have 100%> pass rate before being accepted to the master branch. If any tests are not passing, only the owner or an administrator may merge, and they must have a valid reason noted in the code review (this is *highly discouraged* for all users and administrators).
 
 ## Format
 
