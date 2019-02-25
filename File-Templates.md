@@ -6,17 +6,17 @@ An example for class modules
 /// Imports
 export class BaseClass {
     // Variables
-    public static _publicStatic: string;
+    public static publicStatic: string;
     ...
     private static _privateStatic: string;
     ...
     public publicVariable: string;
     ...
-    private privateVariable: string;
+    private _privateVariable: string;
     ...
     // Getters/Setters
-    public get variable(): string { return this.privateVariable; }
-    public set variable(s: string) { this.privateVariable = s; }
+    public get variable(): string { return this._privateVariable; }
+    public set variable(s: string) { this._privateVariable = s; }
     ...
     // Methods
     constructor() {}
@@ -28,33 +28,5 @@ export class BaseClass {
     ...
     private privateMethod(): void {}
     ...
-}
-```
-
-# Scene Template
-An example of a Scene JSON file.
-```json
-{
-    "tag": "basicscene",
-    "entityArray": [
-        {
-            "tag": "player",
-            "transform": {
-                "x": 0,
-                "y": 0
-            },
-            "components": [],
-            "children": []
-        },
-        {
-            "tag": "camera",
-            "transform": {
-                "x": 0,
-                "y": 0
-            },
-            "components": [],
-            "children": []
-        }
-    ]
 }
 ```
