@@ -2,7 +2,7 @@
 
 Welcome to the Sunset Engine wiki. This wiki will be used to give developers all the tools and knowledge they need to create the best works of art they can. The engine also has [API documentation](http://spollock.ca/sunset-engine/docs) for a full rundown of all systems and functions that you can use. Personally, I've always found that reading the API can answer a lot of unanswered/unasked questions too. For any mistakes or questions please submit an issue with the corresponding tags. Enjoy the engine and hope these documents find you well.
 
-The Wiki, API and Documentation are all great resources into how this project works and I plan to keep adding to the documents as this project progresses. If you have any questions or run into any issues, please check out the project's [issues](https://github.com/srepollock/sunset-engine/issues), the wiki pages here or feel free to send me an email (@srepollock).
+The Wiki, API and Documentation are all great resources into how this project works and I plan to keep adding to the documents as this project progresses. If you have any questions or run into any issues, please check out the project's [issues](https://github.com/srepollock/sunset-engine/issues), the wiki pages here or feel free to send me an email ([@srepollock](https://github.com/srepollock)).
 
 ## About
 
